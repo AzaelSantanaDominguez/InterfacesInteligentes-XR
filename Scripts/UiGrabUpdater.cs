@@ -9,7 +9,7 @@ using UnityEngine.XR.Interaction.Toolkit.Interactors;
 /// estado, mano con la que se agarra y número de veces que se ha cogido.
 /// </summary>
 [RequireComponent(typeof(XRBaseInteractable))]
-public class GrabUIUpdater : MonoBehaviour
+public class UIGrabUpdater : MonoBehaviour
 {
     [SerializeField] private TextMeshProUGUI statusText;
     [SerializeField, Tooltip("Nombre que se muestra en la UI")]
