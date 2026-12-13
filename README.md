@@ -95,7 +95,7 @@ Los dos scripts escuchan los eventos del interactable, `selectEntered` (al selec
 - En URP Lit el color se cambia con la propiedad `_BaseColor`, porque `material.color` no funciona con ese shader.
 - Se usa `renderer.material`, que crea una instancia del material por objeto: así el cubo y la esfera cambian de color por separado.
 
-### [`GrabUIUpdater.cs`](Scripts/UIGrabUpdater.cs): objeto de la Asset Store
+### [`GrabUIUpdater.cs`](Scripts/UiGrabUpdater.cs): objeto de la Asset Store
 
 - Al agarrar el objeto, el texto muestra **agarrado**, la **mano** que lo coge y el **número de veces** que se ha cogido.
 - La mano se obtiene con `args.interactorObject.handedness`.
